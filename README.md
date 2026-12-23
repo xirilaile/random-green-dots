@@ -1,15 +1,17 @@
 # Random green dots
 
-This calendar artwork uses synthetic commit dates through December 2029.
-The dates form a random pattern and do not represent software development activity.
+A decorative GitHub calendar from March 1, 2021 through December 23, 2026.
+The dates are synthetic. The dots do not represent software development activity.
 
-| Year | Days with dots | Commits |
+| Year | Days with commits | Commits |
 | --- | ---: | ---: |
-| 2025 | 2 | 5 |
-| 2026 | 169 | 332 |
-| 2027 | 159 | 309 |
-| 2028 | 159 | 321 |
-| 2029 | 159 | 327 |
-| **Total** | **648** | **1294** |
+| 2021 | 133 | 285 |
+| 2022 | 147 | 352 |
+| 2023 | 169 | 432 |
+| 2024 | 125 | 319 |
+| 2025 | 165 | 406 |
+| 2026 | 166 | 330 |
+| **Total** | **905** | **2124** |
 
-Generated on 2026-12-23 using the calendar layout from [Text to Commit History](https://github.com/Erfaniaa/text-to-commit-history).
+The pattern includes quiet periods, clusters of busy weekdays and occasional weekends.
+Based on [Text to Commit History](https://github.com/Erfaniaa/text-to-commit-history).
